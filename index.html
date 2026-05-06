@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Insta Clone</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+<header>
+    <div id="myinstaclonediv">
+    <h1 id="myinstaclone">INSTA CLONE</h1>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="post">
+        <img src="https://picsum.photos/500/300" class="post-img">
+
+        <div class="actions">
+            <button onclick="likePost(this)">❤️ Like</button>
+            <span class="likes">0 Likes</span>
+        </div>
+
+        <div class="comments">
+            <input type="text" placeholder="Add a comment..." class="comment-input">
+            <button onclick="addComment(this)">Post</button>
+            <ul class="comment-list"></ul>
+        </div>
+    </div>
+
+</div>
+<img id="img_1" src="insta_1.jpg" alt="pic1">
+<img id="img_2" src="insta_2.jpg" alt="pic2">
+<img id="img_3" src="insta_3.jpg" alt="pic3">
+
+<script src="script.js"></script>
+</body>
+</html>

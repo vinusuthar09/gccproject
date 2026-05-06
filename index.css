@@ -1,0 +1,271 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    margin: 0;
+}
+
+header {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+}
+
+.container {/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+
+}
+
+/* Body background */
+body {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+}
+
+/* Header */
+header {
+    background: #fff;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Post Card */
+.post {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+.post-img {
+    width: 100%;
+    height: auto;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+/* Like Button */
+.actions button {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s;
+}
+
+.actions button:hover {
+    transform: scale(1.2);
+    color: red;
+}
+
+/* Likes text */
+.likes {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Comments section */
+.comments {
+    padding: 10px;
+}
+
+/* Input */
+.comment-input {
+    width: 70%;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+.comment-input:focus {
+    border-color: #ff4d6d;
+    box-shadow: 0 0 5px rgba(255, 77, 109, 0.5);
+}
+
+/* Post button */
+.comments button {
+    padding: 8px 12px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.comments button:hover {
+    background: #e63950;
+}
+
+/* Comment list */
+.comment-list {
+    margin-top: 10px;
+    list-style: none;
+}
+
+.comment-list li {
+    background: #f1f1f1;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.post {
+    background: white;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.post-img {
+    width: 100%;
+}
+
+.actions {
+    padding: 10px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 16px;
+}
+
+.likes {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.comments {
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+
+.comment-input {
+    width: 70%;
+    padding: 5px;
+}
+
+.comment-list {
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.comment-list li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+#myinstaclonediv{
+    background-color: lightcyan;
+    border: 3px solid black;
+    height: 100px;
+    width: 300px;
+    font-family: cursive;
+    font-size: 10px;
+    transition: all 0.7s ease-in 1ms;
+}
+#myinstaclone{
+    color: rgb(225, 140, 13);
+    position: absolute;
+    top: 35px;
+    left: 55px;
+}
+#img_1{
+    width:150px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 50%;
+    position: absolute;
+    right: 100px;
+    top: 150px;
+    background-size: cover;
+    transition: all 2s ease 0.5;
+}
+#img_2{
+     width:150px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 50%;
+    position: absolute;
+    right: 300px;
+    top: 300px;
+    background-size: cover;
+}
+#img_3{
+     width:150px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 50%;
+    position: absolute;
+    right: 100px;
+    top: 450px;
+    background-size: cover;
+}
+#img_1:hover{
+    transform: scale(1.1);
+    border: 3px solid blueviolet;
+}
+#img_2:hover{
+    transform: scale(1.1);
+    border: 3px solid blueviolet;
+}
+#img_3:hover{
+    transform: scale(1.1);
+    border: 3px solid blueviolet;
+}
+#myinstaclonediv:hover{
+    border-radius: 30px;
+    background-color: lighblue;
+}
